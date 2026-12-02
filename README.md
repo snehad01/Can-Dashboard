@@ -292,7 +292,7 @@ Possible extensions include:
 
 **Sneha D**
 
-B.Tech – Electrical and Electronics Engineering
+B.Tech – Electronics and communication Engineering
 
 Interested in Embedded Systems, Embedded Firmware, Automotive Electronics, and Software Development.
 
